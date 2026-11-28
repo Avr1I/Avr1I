@@ -4,6 +4,7 @@
 - 🌱 I’m currently learning **Some Data's Stuff** At Uni
 -  I like to Code Things that Solve Problems I Encounter In My Daily Life
 -  I'm currently working on an AI based Pinterest Upscaler
+![Description de l'image](download.jpg)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
