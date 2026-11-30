@@ -1,3 +1,4 @@
+<p align="center"><img src="header.png" alt="image"></p>
 <h1 align="center">Hi 👋, I'm Mohamed Fayed</h1>
 <h3 align="center">A fullstack Engineering Student !</h3>
 
