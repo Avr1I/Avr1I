@@ -1,5 +1,5 @@
 <p align="center"><img src="header.PNG" alt="image"></p>
-<h1 align="center">Hi 👋, I'm Mohamed Fayed</h1>
+<h1 align="center">Sup 👋, I'm Mohamed Fayed</h1>
 <h3 align="center">A fullstack Engineering Student !</h3>
 
 - 🌱 I’m currently learning **Some Data's Stuff** At Uni
